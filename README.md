@@ -148,6 +148,11 @@ NOTE: 生成AIを業務に組み込む開発を、計画・品質・環境の面
 
 ## 課外活動
 
+### 個人開発
+
+- [Snotra](https://github.com/finelagusaz/Snotra)
+  - Windows用のコマンドライン型ランチャー（Rust / Tauri）
+
 ### 社外プロジェクト
 
 - [NPO法人 まちづくりエージェント SIDE BEACH CITY\.](https://sbc.yokohama/)

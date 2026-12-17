@@ -4,7 +4,7 @@
 
 | key     | value                                                        |
 |---------|--------------------------------------------------------------|
-| blog    | [wired raveng](https://blog.electricsea.io/) |
+| blog    | [wired raven](https://blog.electricsea.io/) |
 | X | [@sesuna](https://x.com/sesuna/)                       |
 | mail    | [algiz.rune@gmail.com](mailto:algiz.rune@gmail.com)                 |
 
